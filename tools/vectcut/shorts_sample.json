@@ -1,0 +1,10 @@
+{
+  "project_name": "태오_머리핀_도둑",
+  "hook_text": "태오가 뭘 들고 튀었다?!",
+  "bgm": {"url": "C:/clips/bgm.mp3", "volume": 0.35},
+  "shots": [
+    {"video": "C:/clips/shot1.mp4", "duration": 4, "caption": "서아 머리핀 반짝✨"},
+    {"video": "C:/clips/shot2.mp4", "duration": 3, "caption": "태오 눈빛 변함 👀"},
+    {"video": "C:/clips/shot3.mp4", "caption": "그리고... 도주 🏃"}
+  ]
+}
